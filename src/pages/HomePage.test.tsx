@@ -5,6 +5,6 @@ import { HomePage } from './HomePage';
 describe('HomePage', () => {
   it('renders the heading', () => {
     render(<HomePage />);
-    expect(screen.getByText('Meetmind')).toBeInTheDocument();
+    expect(screen.getByText('Meetmind SDK')).toBeInTheDocument();
   });
 });
